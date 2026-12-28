@@ -1,6 +1,6 @@
 {
   "name": "runapi-ai/producer",
-  "description": "RunAPI Producer Composer package for FUZZ music generation in PHP applications",
+  "description": "RunAPI Producer Composer package for historical task queries; new generation requests return HTTP 410.",
   "type": "library",
   "license": "Apache-2.0",
   "authors": [
@@ -11,7 +11,7 @@
   ],
   "require": {
     "php": ">=8.2",
-    "runapi-ai/core": "^0.9.0"
+    "runapi-ai/core": "^0.10.1"
   },
   "autoload": {
     "psr-4": {

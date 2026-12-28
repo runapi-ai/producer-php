@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.3.1](https://github.com/runapi-ai/producer-php/releases/tag/v0.3.1) - 2026-12-28
+
+### Changed
+- Document the 2026-12-14 retirement of all eight FUZZ models; new generation requests return HTTP 410.
+  Migration: Existing task queries remain available.
+
+
 ## [v0.3.0](https://github.com/runapi-ai/producer-php/releases/tag/v0.3.0) - 2026-09-30
 
 ### Changed
